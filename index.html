@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Nova Drop — a curated collection of trend-forward everyday products."
+    />
+    <title>Nova Drop — Curated for Everyday</title>
+    <link rel="stylesheet" href="store.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <p>Free tracked shipping on orders over $75</p>
+      <p class="announcement-extra">30-day easy returns · Secure checkout</p>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Nova Drop home">
+        NOVA<span>DROP</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#shop">Shop</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#about">Our story</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button search-toggle" type="button" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m20 20-4-4"></path>
+          </svg>
+        </button>
+        <button class="cart-button" type="button" aria-label="Open shopping cart">
+          <span>Cart</span>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-button" type="button" aria-label="Open menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <a href="#shop">Shop</a>
+        <a href="#bestsellers">Bestsellers</a>
+        <a href="#about">Our story</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">The new everyday edit</span>
+          <h1>Things worth<br /><em>talking about.</em></h1>
+          <p>
+            Curated upgrades for your home, routine, and on-the-go life.
+            Useful by design. Unmissable by nature.
+          </p>
+          <a class="primary-button" href="#shop">
+            Shop the edit
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6"></path>
+            </svg>
+          </a>
+        </div>
+        <div class="hero-visual" aria-label="Featured product collage">
+          <div class="hero-card hero-card-main">
+            <div class="hero-product-image hero-product-image-one"></div>
+            <span>01 / Home</span>
+          </div>
+          <div class="hero-card hero-card-small">
+            <div class="hero-product-image hero-product-image-two"></div>
+            <span>02 / Tech</span>
+          </div>
+          <div class="hero-sticker">Curated<br />weekly</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Store benefits">
+        <div class="ticker-track">
+          <span>Trending finds</span><i></i>
+          <span>Free shipping over $75</span><i></i>
+          <span>30-day returns</span><i></i>
+          <span>Secure checkout</span><i></i>
+          <span>Trending finds</span><i></i>
+          <span>Free shipping over $75</span><i></i>
+          <span>30-day returns</span><i></i>
+          <span>Secure checkout</span><i></i>
+        </div>
+      </section>
+
+      <section class="shop-section" id="shop" aria-labelledby="shop-title">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Shop the collection</span>
+            <h2 id="shop-title">The current <em>obsessions.</em></h2>
+          </div>
+          <p><strong id="product-count">20</strong> hand-picked finds</p>
+        </div>
+
+        <div class="catalog-tools">
+          <div class="category-list" aria-label="Filter by category">
+            <button class="category-button is-active" type="button" data-category="All">All</button>
+            <button class="category-button" type="button" data-category="Home">Home</button>
+            <button class="category-button" type="button" data-category="Tech">Tech</button>
+            <button class="category-button" type="button" data-category="Lifestyle">Lifestyle</button>
+            <button class="category-button" type="button" data-category="Beauty">Beauty</button>
+          </div>
+          <div class="sort-wrap">
+            <label for="sort-select">Sort:</label>
+            <select id="sort-select">
+              <option value="featured">Featured</option>
+              <option value="rating">Top rated</option>
+              <option value="low">Price: low to high</option>
+              <option value="high">Price: high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="search-panel" aria-hidden="true">
+          <label for="search-input">What are you looking for?</label>
+          <div>
+            <input id="search-input" type="search" placeholder="Search products..." autocomplete="off" />
+            <button class="search-close" type="button" aria-label="Close search">×</button>
+          </div>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="no-results" hidden>
+          <h3>No finds match that search.</h3>
+          <p>Try another keyword or browse all products.</p>
+          <button type="button" class="text-button clear-filters">Clear filters</button>
+        </div>
+      </section>
+
+      <section class="feature-banner" id="bestsellers" aria-labelledby="feature-title">
+        <div class="feature-copy">
+          <span class="eyebrow">Bestseller / 01</span>
+          <h2 id="feature-title">The glow-up<br />you can <em>feel.</em></h2>
+          <p>
+            Meet the compact facial tool that turns a five-minute routine into
+            a daily reset.
+          </p>
+          <button class="primary-button feature-add" type="button" data-product-id="17">
+            Add to cart · $39
+          </button>
+        </div>
+        <div class="feature-art" aria-hidden="true">
+          <div class="feature-orb"></div>
+          <div class="feature-device">
+            <span></span>
+          </div>
+          <p>Microcurrent<br />facial tool</p>
+        </div>
+      </section>
+
+      <section class="reviews-section" aria-labelledby="reviews-title">
+        <div class="reviews-heading">
+          <span class="eyebrow">Loved by real people</span>
+          <h2 id="reviews-title">Unboxing joy,<br /><em>every day.</em></h2>
+        </div>
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “The quality surprised me—in the best way. It looks even better
+              in person and arrived faster than expected.”
+            </blockquote>
+            <div><strong>Jamie R.</strong><span>Verified buyer</span></div>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “My new favorite little upgrade. Simple, useful, and the packaging
+              made the whole experience feel special.”
+            </blockquote>
+            <div><strong>Mel A.</strong><span>Verified buyer</span></div>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Easy ordering, clear updates, and exactly as described. I’ve
+              already sent the link to two friends.”
+            </blockquote>
+            <div><strong>Priya S.</strong><span>Verified buyer</span></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section" id="about" aria-labelledby="about-title">
+        <div>
+          <span class="eyebrow">Why Nova Drop</span>
+          <h2 id="about-title">Less scrolling.<br /><em>More discovering.</em></h2>
+        </div>
+        <div class="about-copy">
+          <p>
+            We find useful, conversation-starting products and bring them together
+            in one considered edit—no endless feeds, no filler.
+          </p>
+          <div class="about-values">
+            <span>01 / Thoughtful finds</span>
+            <span>02 / Clear pricing</span>
+            <span>03 / Easy returns</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <div>
+          <span class="eyebrow">Good finds, no clutter</span>
+          <h2 id="newsletter-title">Get the next drop.</h2>
+        </div>
+        <form class="newsletter-form">
+          <label for="email">Email address</label>
+          <div>
+            <input id="email" type="email" placeholder="you@example.com" required />
+            <button type="submit" aria-label="Subscribe to newsletter">→</button>
+          </div>
+          <p class="form-message" role="status"></p>
+        </form>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div>
+          <span class="eyebrow">Need help?</span>
+          <h2 id="contact-title">We're here for<br /><em>the little things.</em></h2>
+        </div>
+        <div class="contact-details">
+          <p>Questions about an order, product, or return? Send us a note.</p>
+          <a href="mailto:hello@novadrop.store">hello@novadrop.store ↗</a>
+          <span>Support hours: Mon–Fri, 9am–5pm UTC</span>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#top">NOVA<span>DROP</span></a>
+      <p>Curated for better everyday moments.</p>
+      <div>
+        <a href="#shop">Shop</a>
+        <a href="#about">About</a>
+        <a href="#contact">Support</a>
+      </div>
+      <span>© <span id="year"></span> Nova Drop</span>
+    </footer>
+
+    <div class="cart-overlay" aria-hidden="true"></div>
+    <aside class="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+      <div class="cart-header">
+        <h2 id="cart-title">Your cart <span class="cart-title-count">(0)</span></h2>
+        <button class="cart-close" type="button" aria-label="Close cart">×</button>
+      </div>
+      <div class="cart-items"></div>
+      <div class="cart-empty">
+        <span>0 items</span>
+        <h3>Your cart is ready for a first find.</h3>
+        <button class="primary-button cart-shop" type="button">Explore the collection</button>
+      </div>
+      <div class="cart-footer" hidden>
+        <div><span>Subtotal</span><strong class="cart-subtotal">$0.00</strong></div>
+        <p>Shipping and taxes calculated at checkout.</p>
+        <button class="checkout-button" type="button">Continue to checkout</button>
+      </div>
+    </aside>
+
+    <dialog class="product-dialog" id="product-dialog">
+      <button class="dialog-close" type="button" aria-label="Close product details">×</button>
+      <div class="dialog-content"></div>
+    </dialog>
+
+    <dialog class="checkout-dialog" id="checkout-dialog">
+      <button class="dialog-close checkout-close" type="button" aria-label="Close checkout">×</button>
+      <form class="checkout-form">
+        <span class="eyebrow">Secure checkout</span>
+        <h2>Almost yours.</h2>
+        <p>Enter your details below. This demo checkout does not process payment.</p>
+        <label>Full name<input name="name" type="text" required /></label>
+        <label>Email<input name="email" type="email" required /></label>
+        <label>Shipping address<input name="address" type="text" required /></label>
+        <div class="checkout-row">
+          <label>City<input name="city" type="text" required /></label>
+          <label>ZIP<input name="zip" type="text" required /></label>
+        </div>
+        <div class="checkout-summary">
+          <span>Order total</span>
+          <strong class="checkout-total">$0.00</strong>
+        </div>
+        <button class="primary-button" type="submit">Place demo order</button>
+        <p class="checkout-message" role="status"></p>
+      </form>
+    </dialog>
+
+    <div class="toast" role="status" aria-live="polite"></div>
+
+    <script src="store.js"></script>
+  </body>
+</html>
